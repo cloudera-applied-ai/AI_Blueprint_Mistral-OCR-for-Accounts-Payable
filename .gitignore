@@ -1,0 +1,19 @@
+# Secrets
+.env
+token.txt
+
+# Synthetic data in data/ap ships with the repo (an AMP launch loads it); the pipeline's local cache does not
+data/ap/cache/
+
+# Internal material, not for the public repo
+docs/reference/
+docs/deck/
+docs/demo/
+docs/response.md
+docs/Cloudera & Mistral 201 Use Case Outline Deck (1).pdf
+
+# Python / OS
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

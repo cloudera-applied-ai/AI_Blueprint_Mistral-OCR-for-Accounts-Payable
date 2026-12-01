@@ -37,6 +37,8 @@ On Cloudera, extraction is not a silo and enterprise data alone cannot read a PD
 
 ## Demo
 
+**[Interactive demo on Reprise](https://app.getreprise.com/launch/W68LN26/)**
+
 Walk through the running application after [Quickstart](#quickstart) deployment:
 
 1. **Action queue** — 40 invoices processed, planted issues surfaced; open an exception to see page highlights next to master data.
